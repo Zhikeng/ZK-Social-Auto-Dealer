@@ -16,7 +16,7 @@ r.get("/", wrap(async (req, res) => {
   const q = parse(z.object({ q: z.string().optional(), sort: z.enum(["price_asc", "price_desc", "rating_desc", "name"]).default("name") }), req.query);
   const filter: any = {};
   if (q.q) { const rx = new RegExp(q.q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"); filter.$or = [{ name: rx }, { description: rx }, { manufacturer: rx }]; }
-  const sort: any = { price_asc: { unitPrice: 1 }, price_desc: { unitPrice: -1 }, rating_desc: { ratingAvg: -1 }, name: { name: 1, unitPrice: 1 } }[q.sort];
+  const sort: any = { price_asc: { unitPrice: 1 }, price_desc: { unitPrice: -1 }, rating_desc: { ratingAvg: -1 }, name: { name: 1, unitPrice: 1 } }[q.sort ?? "name"];
   res.json({ parts: (await Part.find(filter).sort(sort).lean()).map(partDto) });
 }));
 
