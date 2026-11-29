@@ -23,7 +23,7 @@ r.get("/", wrap(async (req, res) => {
   if (q.status) filter.status = q.status;
   if (q.maxPrice) filter.price = { $lte: q.maxPrice };
 
-  const sort: any = { price_asc: { price: 1 }, price_desc: { price: -1 }, year_desc: { year: -1 }, rating_desc: { ratingAvg: -1 } }[q.sort];
+  const sort: any = { price_asc: { price: 1 }, price_desc: { price: -1 }, year_desc: { year: -1 }, rating_desc: { ratingAvg: -1 } }[q.sort ?? "price_desc"];
   const cars = await Car.find(filter).sort(sort).lean();
   const makes = await Car.distinct("make");
   res.json({ cars: cars.map(carDto), makes: makes.sort() });
