@@ -23,7 +23,7 @@ r.get("/", requireAuth, wrap(async (req, res) => {
   }
   if (q.before) filter.createdAt = { $lt: new Date(q.before) };
 
-  const posts = await Post.find(filter).sort({ createdAt: -1 }).limit(q.limit).populate("authorId", AUTHOR_FIELDS).lean();
+  const posts = await Post.find(filter).sort({ createdAt: -1 }).limit(q.limit ?? 20).populate("authorId", AUTHOR_FIELDS).lean();
   res.json({ posts: posts.map((p) => serializePost(p, req.userId)) });
 }));
 
