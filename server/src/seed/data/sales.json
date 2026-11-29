@@ -1,0 +1,130 @@
+[
+  {
+    "legacyId": 1,
+    "carLegacyId": 1004,
+    "customerLegacyId": 1005,
+    "repLegacyId": 1006,
+    "saleDate": "2025-08-01",
+    "salePrice": 29550.0
+  },
+  {
+    "legacyId": 2,
+    "carLegacyId": 1008,
+    "customerLegacyId": 1007,
+    "repLegacyId": 1000,
+    "saleDate": "2025-04-29",
+    "salePrice": 33860.0
+  },
+  {
+    "legacyId": 3,
+    "carLegacyId": 1011,
+    "customerLegacyId": 1013,
+    "repLegacyId": 1003,
+    "saleDate": "2025-05-15",
+    "salePrice": 21000.0
+  },
+  {
+    "legacyId": 4,
+    "carLegacyId": 1017,
+    "customerLegacyId": 1014,
+    "repLegacyId": 1001,
+    "saleDate": "2025-02-11",
+    "salePrice": 49200.0
+  },
+  {
+    "legacyId": 5,
+    "carLegacyId": 1024,
+    "customerLegacyId": 1006,
+    "repLegacyId": 1007,
+    "saleDate": "NOW",
+    "salePrice": 109990.0
+  },
+  {
+    "legacyId": 6,
+    "carLegacyId": 1025,
+    "customerLegacyId": 1016,
+    "repLegacyId": 1008,
+    "saleDate": "2025-06-05",
+    "salePrice": 99990.0
+  },
+  {
+    "legacyId": 7,
+    "carLegacyId": 1027,
+    "customerLegacyId": 1007,
+    "repLegacyId": 1000,
+    "saleDate": "2025-07-23",
+    "salePrice": 72490.0
+  },
+  {
+    "legacyId": 8,
+    "carLegacyId": 1031,
+    "customerLegacyId": 1006,
+    "repLegacyId": 1009,
+    "saleDate": "2025-03-03",
+    "salePrice": 76400.0
+  },
+  {
+    "legacyId": 9,
+    "carLegacyId": 1032,
+    "customerLegacyId": 1008,
+    "repLegacyId": 1008,
+    "saleDate": "2025-05-31",
+    "salePrice": 49500.0
+  },
+  {
+    "legacyId": 10,
+    "carLegacyId": 1033,
+    "customerLegacyId": 1018,
+    "repLegacyId": 1000,
+    "saleDate": "2025-08-05",
+    "salePrice": 59900.0
+  },
+  {
+    "legacyId": 11,
+    "carLegacyId": 1038,
+    "customerLegacyId": 1010,
+    "repLegacyId": 1009,
+    "saleDate": "2025-06-06",
+    "salePrice": 210000.0
+  },
+  {
+    "legacyId": 12,
+    "carLegacyId": 1039,
+    "customerLegacyId": 1012,
+    "repLegacyId": 1004,
+    "saleDate": "2025-05-25",
+    "salePrice": 110000.0
+  },
+  {
+    "legacyId": 13,
+    "carLegacyId": 1040,
+    "customerLegacyId": 1015,
+    "repLegacyId": 1005,
+    "saleDate": "2025-05-20",
+    "salePrice": 88800.0
+  },
+  {
+    "legacyId": 14,
+    "carLegacyId": 1041,
+    "customerLegacyId": 1011,
+    "repLegacyId": 1010,
+    "saleDate": "2025-02-04",
+    "salePrice": 55999.0
+  },
+  {
+    "legacyId": 15,
+    "carLegacyId": 1042,
+    "customerLegacyId": 1010,
+    "repLegacyId": 1002,
+    "saleDate": "2025-02-14",
+    "salePrice": 42999.0
+  },
+  {
+    "legacyId": 16,
+    "carLegacyId": 1043,
+    "customerLegacyId": 1009,
+    "repLegacyId": 1011,
+    "saleDate": "2025-03-24",
+    "salePrice": 59800.0
+  }
+]

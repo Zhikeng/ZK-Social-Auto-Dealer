@@ -1,0 +1,122 @@
+[
+  {
+    "legacyId": 1000,
+    "name": "OIL FILTER",
+    "description": "ENGINE OIL FILTER",
+    "manufacturer": "BOSCH",
+    "unitPrice": 15.5,
+    "stockQuantity": 100
+  },
+  {
+    "legacyId": 1001,
+    "name": "OIL FILTER",
+    "description": "ENGINE OIL FILTER",
+    "manufacturer": "MOBILE 1",
+    "unitPrice": 19.5,
+    "stockQuantity": 200
+  },
+  {
+    "legacyId": 1002,
+    "name": "BRAKE PADS(FRONT)",
+    "description": "FRONT BRAKE PADS SET",
+    "manufacturer": "AKEBONO",
+    "unitPrice": 75.0,
+    "stockQuantity": 50
+  },
+  {
+    "legacyId": 1003,
+    "name": "BRAKE PADS(FRONT)",
+    "description": "FRONT BRAKE PADS SET",
+    "manufacturer": "BREMBO",
+    "unitPrice": 95.0,
+    "stockQuantity": 150
+  },
+  {
+    "legacyId": 1004,
+    "name": "SPARK PLUGS (SET OF 4)",
+    "description": "IRIDIUM SPARK PLUGS",
+    "manufacturer": "NGK",
+    "unitPrice": 40.0,
+    "stockQuantity": 75
+  },
+  {
+    "legacyId": 1005,
+    "name": "SPARK PLUGS (SET OF 4)",
+    "description": "IRIDIUM SPARK PLUGS",
+    "manufacturer": "CHAMPION",
+    "unitPrice": 50.0,
+    "stockQuantity": 95
+  },
+  {
+    "legacyId": 1006,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "MICHELIN",
+    "unitPrice": 120.0,
+    "stockQuantity": 330
+  },
+  {
+    "legacyId": 1007,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "BRIDGESTONE",
+    "unitPrice": 157.0,
+    "stockQuantity": 180
+  },
+  {
+    "legacyId": 1008,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "YOKOHAMA",
+    "unitPrice": 190.0,
+    "stockQuantity": 100
+  },
+  {
+    "legacyId": 1009,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "GOODYEAR",
+    "unitPrice": 130.0,
+    "stockQuantity": 130
+  },
+  {
+    "legacyId": 1010,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "KUMHO",
+    "unitPrice": 110.0,
+    "stockQuantity": 230
+  },
+  {
+    "legacyId": 1011,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "DUNLOP",
+    "unitPrice": 90.0,
+    "stockQuantity": 500
+  },
+  {
+    "legacyId": 1012,
+    "name": "TIRE (ALL-SEASON)",
+    "description": "205/55R16 ALL-SEASON TIRE",
+    "manufacturer": "PIRELLI",
+    "unitPrice": 150.0,
+    "stockQuantity": 80
+  },
+  {
+    "legacyId": 1013,
+    "name": "WIPER BLADES",
+    "description": "FRONT WINDSHIELD WIPER BLADES",
+    "manufacturer": "RAIN-X",
+    "unitPrice": 25.0,
+    "stockQuantity": 120
+  },
+  {
+    "legacyId": 1014,
+    "name": "WIPER BLADES",
+    "description": "FRONT WINDSHIELD WIPER BLADES",
+    "manufacturer": "BOSCH",
+    "unitPrice": 35.0,
+    "stockQuantity": 120
+  }
+]

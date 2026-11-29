@@ -1,0 +1,71 @@
+[
+  {
+    "legacyId": 1,
+    "carLegacyId": 1005,
+    "serviceDate": "2025-08-05",
+    "description": "OIL CHANGE AND TIRE ROTATION",
+    "parts": [
+      {
+        "partLegacyId": 1000,
+        "quantityUsed": 1
+      },
+      {
+        "partLegacyId": 1007,
+        "quantityUsed": 4
+      }
+    ],
+    "totalCost": 643.5
+  },
+  {
+    "legacyId": 2,
+    "carLegacyId": 1016,
+    "serviceDate": "2025-08-03",
+    "description": "BRAKE SYSTEM INSPECTION AND PAD REPLACEMENT",
+    "parts": [
+      {
+        "partLegacyId": 1003,
+        "quantityUsed": 1
+      }
+    ],
+    "totalCost": 95.0
+  },
+  {
+    "legacyId": 3,
+    "carLegacyId": 1020,
+    "serviceDate": "2025-08-02",
+    "description": "TIRE CHANGE",
+    "parts": [
+      {
+        "partLegacyId": 1008,
+        "quantityUsed": 4
+      }
+    ],
+    "totalCost": 760.0
+  },
+  {
+    "legacyId": 4,
+    "carLegacyId": 1029,
+    "serviceDate": "2025-08-01",
+    "description": "OIL CHANGE",
+    "parts": [
+      {
+        "partLegacyId": 1001,
+        "quantityUsed": 1
+      }
+    ],
+    "totalCost": 19.5
+  },
+  {
+    "legacyId": 5,
+    "carLegacyId": 1034,
+    "serviceDate": "2025-08-06",
+    "description": "BRAKE SYSTEM INSPECTION AND PAD REPLACEMENT",
+    "parts": [
+      {
+        "partLegacyId": 1003,
+        "quantityUsed": 1
+      }
+    ],
+    "totalCost": 95.0
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "zk-auto-social",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZK Auto: car and parts store with a real-time social feed (React + TypeScript + MongoDB)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server",
+    "typecheck": "npm run typecheck --prefix server && npm run typecheck --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

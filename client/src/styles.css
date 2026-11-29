@@ -1,0 +1,169 @@
+/* ZK Auto — design tokens
+   Palette comes from the world of a dealership lot: wet asphalt, concrete, painted lane lines, a blue price tag. */
+:root {
+  --ink: #141B24;          /* asphalt */
+  --concrete: #E7EBEE;     /* page */
+  --panel: #FFFFFF;
+  --line: #CBD3DA;
+  --muted: #55626E;
+  --lane: #F2C230;         /* road-marking yellow */
+  --signal: #1F5FBF;       /* price-tag blue */
+  --danger: #B3261E;
+  --ok: #1E7B4F;
+  --radius: 6px;
+  --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body { margin: 0; background: var(--concrete); color: var(--ink); font: 400 16px/1.5 var(--body); }
+h1, h2, h3 { font-family: var(--display); font-stretch: 85%; font-weight: 800; letter-spacing: -0.01em; line-height: 1.1; margin: 0 0 .5rem; }
+h1 { font-size: clamp(2rem, 4vw, 2.75rem); }
+h3 { font-size: 1.2rem; font-weight: 700; }
+a { color: var(--signal); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+p { margin: .25rem 0 .75rem; max-width: 70ch; }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; border-radius: 3px; }
+.muted { color: var(--muted); } .small { font-size: .85rem; } .error { color: var(--danger); font-weight: 500; }
+code { background: #fff; padding: 1px 5px; border-radius: 3px; border: 1px solid var(--line); }
+
+/* top bar + lane line (the memorable bit) */
+.topbar { background: var(--ink); color: #fff; position: sticky; top: 0; z-index: 10; }
+.topbar-inner { max-width: 1120px; margin: 0 auto; padding: .6rem 1rem; display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.brand { font: 900 1.6rem/1 var(--display); font-stretch: 75%; color: #fff; text-decoration: none; letter-spacing: .01em; }
+.brand span { color: var(--lane); margin-left: 2px; }
+.topbar nav { display: flex; gap: 1rem; flex: 1; }
+.topbar nav a { color: #C9D2DA; text-decoration: none; padding: .25rem 0; border-bottom: 2px solid transparent; font-weight: 500; }
+.topbar nav a:hover { color: #fff; }
+.topbar nav a.active { color: #fff; border-color: var(--lane); }
+.lane { height: 4px; background: repeating-linear-gradient(90deg, var(--lane) 0 28px, transparent 28px 48px); }
+.who { display: flex; align-items: center; gap: .75rem; }
+.who-link { display: flex; align-items: center; gap: .5rem; color: #fff; text-decoration: none; }
+.topbar .link { color: #C9D2DA; }
+
+.weather-wrap { position: relative; }
+.weather { background: #223041; color: #fff; border: 1px solid #36465A; border-radius: 999px; padding: .3rem .8rem; font: inherit; font-size: .88rem; cursor: pointer; }
+.weather .muted { color: #9DB0C4; }
+.weather-pop { position: absolute; right: 0; top: calc(100% + 8px); width: 290px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem; box-shadow: 0 8px 24px rgba(20,27,36,.18); }
+.weather-pop .tip { border-left: 4px solid var(--lane); padding-left: .6rem; }
+
+.ticker { background: var(--lane); color: var(--ink); font-size: .9rem; font-weight: 500; padding: .35rem 1rem; text-align: center; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #7a6a2a; margin-right: 6px; }
+.dot[data-on="true"] { background: var(--ok); }
+
+.page { max-width: 1120px; margin: 0 auto; padding: 1.5rem 1rem 3rem; min-height: 70vh; }
+.foot { text-align: center; padding: 1.5rem; }
+.two-col { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1.5rem; align-items: start; }
+.side { position: sticky; top: 90px; }
+@media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } .side { position: static; } .detail { grid-template-columns: 1fr !important; } }
+
+/* surfaces */
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; margin-bottom: .9rem; }
+.empty { border: 2px dashed var(--line); border-radius: var(--radius); padding: 1.5rem; text-align: center; color: var(--muted); }
+.empty h3 { color: var(--ink); }
+.empty p { margin-inline: auto; }
+
+/* controls */
+.btn { font: 600 .95rem var(--body); border: 1.5px solid var(--ink); background: var(--panel); color: var(--ink); border-radius: var(--radius); padding: .5rem .95rem; cursor: pointer; text-decoration: none; display: inline-block; text-align: center; }
+.btn:hover { background: #F2F5F7; }
+.btn.primary { background: var(--ink); color: #fff; }
+.btn.primary:hover { background: #26323F; }
+.btn.small { padding: .25rem .65rem; font-size: .85rem; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.link { background: none; border: 0; padding: 0; font: inherit; color: var(--signal); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.link.liked { color: var(--ok); font-weight: 600; }
+.form { display: flex; flex-direction: column; gap: .7rem; }
+.form label, .filters label { display: flex; flex-direction: column; gap: .2rem; font-size: .85rem; font-weight: 600; color: var(--muted); flex: 1; }
+.check { flex-direction: row !important; align-items: center; gap: .5rem !important; font-weight: 500 !important; }
+input, select, textarea { font: 400 1rem var(--body); padding: .5rem .6rem; border: 1.5px solid var(--line); border-radius: var(--radius); background: #fff; color: var(--ink); width: 100%; }
+input[type="checkbox"] { width: auto; }
+input:focus, select:focus, textarea:focus { border-color: var(--signal); outline: none; box-shadow: 0 0 0 3px rgba(31,95,191,.2); }
+.row { display: flex; gap: .75rem; align-items: flex-end; flex-wrap: wrap; }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem; }
+.inline-form { display: flex; gap: .5rem; }
+
+.tabs { display: flex; gap: .25rem; border-bottom: 2px solid var(--line); margin: 1rem 0; }
+.tabs button { background: none; border: 0; padding: .55rem 1rem; font: 600 .95rem var(--body); color: var(--muted); cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-color: var(--lane); }
+
+.avatar { display: inline-grid; place-items: center; border-radius: 50%; color: #fff; font-family: var(--display); font-weight: 800; flex: none; }
+.userlink { font-weight: 600; color: var(--ink); text-decoration: none; }
+.userlink:hover { text-decoration: underline; }
+.badge { font-size: .75rem; font-weight: 600; border: 1px solid var(--line); border-radius: 999px; padding: .1rem .55rem; background: #F2F5F7; }
+.status-sold .badge, .status-in-service .badge { background: #EFE4E3; color: var(--danger); border-color: #E3C6C3; }
+.status-available .badge { background: #E1F0E8; color: var(--ok); border-color: #BBDCCB; }
+.price { font-family: var(--display); font-size: 1.25rem; font-weight: 800; color: var(--signal); }
+.price.big { font-size: 2.2rem; margin: 0 0 .75rem; }
+.stars button { background: none; border: 0; padding: 0 1px; font-size: 1.05rem; color: #C6CDD3; cursor: default; }
+.stars button:not(:disabled) { cursor: pointer; }
+.stars button.on { color: #D9A400; }
+
+/* the plate: VIN styled like a license plate */
+.plate { display: inline-block; font: 800 .8rem/1 var(--display); font-stretch: 80%; letter-spacing: .12em; padding: .3rem .6rem; background: #fff; color: var(--ink); border: 2px solid var(--ink); border-top: 6px solid var(--signal); border-radius: 4px; margin: .35rem 0; }
+
+/* cars */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .9rem; }
+.car { padding: 0; overflow: hidden; display: flex; flex-direction: column; margin: 0; }
+.car-swatch { height: 70px; display: flex; align-items: flex-end; padding: .4rem .7rem; border-bottom: 1px solid var(--line); }
+.car-swatch span { font: 900 1.6rem/1 var(--display); color: rgba(20,27,36,.55); mix-blend-mode: multiply; }
+.car-body { padding: .8rem 1rem 1rem; display: flex; flex-direction: column; gap: .2rem; }
+.car-body h3 a { color: var(--ink); text-decoration: none; }
+.car-body h3 a:hover { text-decoration: underline; }
+.car-foot { display: flex; align-items: center; gap: .6rem; margin-top: .4rem; flex-wrap: wrap; }
+.car-foot .link { margin-left: auto; }
+.detail { display: grid; grid-template-columns: 1fr 320px; gap: 1.5rem; align-items: start; }
+.specs { display: grid; grid-template-columns: 110px 1fr; gap: .35rem 1rem; margin: 1rem 0; }
+.specs dt { color: var(--muted); } .specs dd { margin: 0; font-weight: 500; }
+.buybox { display: flex; flex-direction: column; gap: .6rem; }
+
+/* parts */
+.part { display: flex; gap: 1rem; justify-content: space-between; flex-wrap: wrap; }
+.part-actions { display: flex; flex-direction: column; align-items: flex-end; gap: .35rem; }
+.part-reviews { flex-basis: 100%; border-top: 1px solid var(--line); padding-top: .75rem; }
+.cart-line { display: grid; grid-template-columns: 1fr 60px 70px; gap: .5rem; align-items: center; padding: .4rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+.cart-line input { padding: .25rem; }
+.cart-total { display: flex; justify-content: space-between; font-size: 1.1rem; margin-top: .75rem; }
+
+/* social */
+.post header { display: flex; gap: .7rem; align-items: center; margin-bottom: .5rem; }
+.post header .link { margin-left: auto; }
+.post-text { font-size: 1.05rem; white-space: pre-wrap; }
+.post-img { max-width: 100%; max-height: 420px; border-radius: var(--radius); display: block; margin: .5rem 0; }
+.post-car { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+.post.kind-purchase { border-left: 5px solid var(--lane); }
+.post footer { display: flex; gap: 1.25rem; margin-top: .6rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+.comments { margin-top: .7rem; display: flex; flex-direction: column; gap: .5rem; }
+.comment { display: flex; gap: .5rem; align-items: flex-start; font-size: .92rem; }
+.review { display: flex; gap: .7rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.reviews { margin-top: 1.5rem; }
+.person { display: flex; align-items: center; gap: .75rem; margin: 0; }
+.person .btn { margin-left: auto; }
+.profile-head { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; }
+.profile-head > div { flex: 1; min-width: 220px; }
+.auth { max-width: 440px; margin: 2rem auto; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ===== ADDED: logo, photo background, music player (append at the very end of styles.css) ===== */
+
+/* logo */
+.brand { display: inline-flex; align-items: center; gap: .55rem; }
+.brand-mark { display: block; flex: none; }
+.brand .brand-word { color: #fff; margin-left: 0; }
+.brand .brand-word span { color: var(--lane); margin-left: 2px; }
+
+/* car photos behind everything. Change --veil (0 to 1) to show more or less of the photo. */
+:root { --veil: .86; }
+.bg-photos { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: var(--concrete); }
+.bg-photo { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transition: opacity 2.5s ease; }
+.bg-photo[data-active="true"] { opacity: 1; }
+.bg-veil { position: absolute; inset: 0; background: rgb(231 235 238 / var(--veil)); }
+@media (prefers-reduced-motion: reduce) { .bg-photo { transition: none; } }
+
+/* music player */
+.music { position: fixed; left: 1rem; bottom: 1rem; z-index: 20; display: flex; align-items: center; gap: .6rem; background: var(--ink); color: #fff; border-radius: 999px; padding: .3rem .4rem; box-shadow: 0 4px 16px rgba(20,27,36,.3); }
+.music-btn { display: inline-flex; align-items: center; gap: .4rem; background: none; border: 0; color: inherit; font: 600 .85rem var(--body); padding: .3rem .7rem; border-radius: 999px; cursor: pointer; }
+.music-btn:hover:not(:disabled) { background: #26323F; }
+.music-btn:disabled { opacity: .6; cursor: not-allowed; }
+.music-btn[aria-pressed="true"] svg { color: var(--lane); }
+.music input[type="range"] { width: 90px; padding: 0; border: 0; box-shadow: none; background: transparent; accent-color: var(--lane); margin-right: .5rem; }
+.music input[type="range"]:focus { box-shadow: none; }
