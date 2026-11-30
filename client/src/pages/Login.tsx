@@ -40,7 +40,7 @@ export default function Login() {
           {mode === "login" ? "New here? Create an account" : "Have an account? Sign in"}
         </button>
       </form>
-      <p className="muted small">Demo data: sign in as <code>alan.s@gmail.com</code> with <code>Password123!</code></p>
+      {/* <p className="muted small">Demo data: sign in as <code>alan.s@gmail.com</code> with <code>Password123!</code></p> */}
     </div>
   );
 }
